@@ -95,3 +95,6 @@ Languages used across my repositories:
 ## Contact
 
 - GitHub: [@CanavarIT](https://github.com/CanavarIT)
+- Email: [canavaritsupport@gmail.com](mailto:canavaritsupport@gmail.com)
+
+[![Email](https://img.shields.io/badge/Email-canavaritsupport@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:canavaritsupport@gmail.com)
