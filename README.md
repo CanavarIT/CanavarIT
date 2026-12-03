@@ -36,6 +36,7 @@ idea  ->  Claude  ->  Android Code Studio  ->  build  ->  test on device  ->  re
 ```
 
 - Code is written together with [Claude](https://claude.ai) by Anthropic
+- Tools: Android Code Studio and Termux on the phone
 - All projects are built in [Android Code Studio](https://github.com/AndroidCSOfficial/android-code-studio)
 - Every build is tested on real Android hardware
 - Focus on classic games and open-source engines
@@ -44,13 +45,16 @@ idea  ->  Claude  ->  Android Code Studio  ->  build  ->  test on device  ->  re
 
 [![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://claude.ai)
 [![Android Code Studio](https://img.shields.io/badge/Android_Code_Studio-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/AndroidCSOfficial/android-code-studio)
+[![Termux](https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgNGgxOGExIDEgMCAwIDEgMSAxdjE0YTEgMSAwIDAgMS0xIDFIM2ExIDEgMCAwIDEtMS0xVjVhMSAxIDAgMCAxIDEtMXptMSAydjEyaDE2VjZINHptMi4zIDIuMyA0IDMuNy00IDMuNy0xLjEtMS4yIDIuNi0yLjUtMi42LTIuNSAxLjEtMS4yek0xMiAxNWg2djEuNmgtNlYxNXoiLz48L3N2Zz4%3D)](https://termux.dev)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 Languages used across my repositories:
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ## Projects
 
@@ -80,8 +84,11 @@ Languages used across my repositories:
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=CanavarIT&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CanavarIT&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117)
+<img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats and total stars" width="49%">
+<img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top languages" width="49%">
+
+<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language" width="49%">
+<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" width="49%">
 
 </div>
 
